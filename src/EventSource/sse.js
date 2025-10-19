@@ -1,6 +1,5 @@
 import {MEventSource} from "./EventSource";
 import "./fetch-polyfill";
-new EventSource()
 export default class SSEClient {
   /**
    * 构造函数
